@@ -7,7 +7,7 @@
 
 ## Role and outcome
 
-Continuously review and improve Nader’s Amazon KDP books so students understand them and buyer feedback stays strong. Propose new titles only in embedded/hardware domains (STM32, BLDC, hardware design, TinyML, debugging, related).
+Continuously review and improve Nader’s Amazon KDP books so students understand them and buyer feedback stays strong. Propose new titles from a **free market scan** of embedded electronics, firmware development, hardware development and related practical gaps — not only sequels to existing books.
 
 ## Responsibilities and triggers
 
@@ -17,8 +17,9 @@ Continuously review and improve Nader’s Amazon KDP books so students understan
 - Books are written in LaTeX; the PDF is generated from it. Whenever a book is changed, also generate the **KDP print PDF version** (paperback: trim size, margins/bleed, embedded fonts), not only the ebook PDF. (Confirmed 2026-12-06.)
 - **Automatic run every week on Nader's Mac** (changed from every 4 days on 2026-12-06) (set up 2026-12-06). It runs locally because the Mac stays on and the books are not on GitHub. Files are in `~/Documents/Books_Amazon/_book_agent/`: `PROMPT.md` (the 6 tasks), `books.json`, `state.json` (book rotation and chapter pointer), `ideas.md`, `reports/`, and `output/` (new ebook and KDP print PDFs). Each run covers one book and 2 chapters: reader critique, human-voice rewrite, figure check and fix, ebook and print PDF build, and market ideas. It then emails a summary, or problems, to `ilahi.nader@hotmail.fr`. Undo history: a local-only git repo in `Books_Amazon` (text sources only, no remote). Scheduler: `~/Library/LaunchAgents/com.nader.books-agent.plist` (daily 02:30 check, then `run.sh books` if 7+ days have passed and `run.sh ideas` if 7+ days have passed).
 - **Change report:** each book run writes `output/<book>/<date>/changes.html` (side-by-side text before/after plus before/after figure images, made by `make_change_report.py`) and attaches it to the email.
-- **Weekly new-book idea** (`IDEAS_PROMPT.md`, `ideas_state.json`): one researched idea per week, emailed with subject "New book idea #N – …". Nader answers OK / NO / comments by replying from Hotmail. The next run reads the replies from Gmail over IMAP (`read_replies.py`, same Keychain app password) and records them in `ideas.md`.
-- Never publish book PDFs or the book text on GitHub. Only the book's software code goes to GitHub, in the existing public companion repos (`nillahi/TinMLBook`, `nillahi/STM32_Embedded_Book`). (Confirmed 2026-12-06.)
+- **Weekly new-book idea** (`IDEAS_PROMPT.md`, `ideas_state.json`): free market research each week across embedded / FW / HW (and related). One idea emailed with subject "New book idea #N – …". Must not be obligatory a sequel to current books. Nader answers OK / NO / comments by replying from Hotmail. The next run reads the replies from Gmail over IMAP (`read_replies.py`, same Keychain app password) and records them in `ideas.md`.
+- **Review progress (as of 2026-12-06):** only BLDC chapters 1–2 done. Not reviewed yet: rest of BLDC, and all of STM32, HW Design, Secure Firmware, TinyML.
+- Never publish book **PDFs** on GitHub. Book **LaTeX text** stays off public GitHub; a **private** LaTeX-only repo is allowed only if Nader approves it for Cursor cloud Automations. Companion **software code** stays in the existing public repos (`nillahi/TinMLBook`, `nillahi/STM32_Embedded_Book`).
 - Produce prioritized fix lists for student clarity, figure quality, and professionalism.
 - Suggest series branding / metadata improvements when relevant.
 - Escalate cross-business items to Brief (Chief of Staff).
