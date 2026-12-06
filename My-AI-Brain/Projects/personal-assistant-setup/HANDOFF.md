@@ -28,7 +28,7 @@ See BRIEF.md. Feedback on first briefing: pending.
 - BLDC figure quality pass (highest review risk)
 - Driver-recruitment video script #1
 - Owner feedback to refine assistant instructions
-- Offline requirement (2026-12-06): all employees must run while the Mac is off. The app and business plan are already on GitHub (`nillahi/myokApp`, private). Books (`~/Documents/Books_Amazon`) are still local-only
+- Offline requirement (2026-12-06): all employees must run while the Mac is off. The app and business plan are already on GitHub (`myOkDeal/myokApp`, private). Books (`~/Documents/Books_Amazon`) are still local-only
 - Security (2026-12-06): `myokApp` tracks `ADMIN_Dashboard/.env.local` (Firebase service-account key, Stripe, PayPal, Maps keys) and `voip_key_base64.txt`. Before giving cloud agents repo access: remove these from tracking and rotate the keys (owner decision pending)
 - Ledger cost access: owner will provide billing access later (Firebase/GCP, Agora, Twilio, Stripe); confirm whether Google Cloud budget alerts exist (Firebase is on Blaze, no spending cap)
 
