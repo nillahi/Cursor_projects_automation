@@ -29,7 +29,12 @@ See BRIEF.md. Feedback on first briefing: pending.
 - Driver-recruitment video script #1
 - Owner feedback to refine assistant instructions
 - Offline requirement (2026-12-06): all employees must run while the Mac is off. The app and business plan are already on GitHub (`myOkDeal/myokApp`, private). Books (`~/Documents/Books_Amazon`) are still local-only
-- Security (2026-12-06): `myokApp` tracks `ADMIN_Dashboard/.env.local` (Firebase service-account key, Stripe, PayPal, Maps keys) and `voip_key_base64.txt`. Before giving cloud agents repo access: remove these from tracking and rotate the keys (owner decision pending)
+- Security (2026-12-06): `myokApp` tracks `ADMIN_Dashboard/.env.local` (Firebase service-account key, Stripe, PayPal, Maps keys) and `voip_key_base64.txt`. Untracked and pushed on the feature branch (2026-12-06). Key rotation 2026-12-06, new keys created and local files updated (backup in `packetup/secrets/rotation-backup-2026-12-06/`):
+  - Firebase service account: new key `e2b6c239…`; old leaked key `35253fad…` to delete after the Bluehost dashboard `.env` is updated. Leave key `369f1900…` (used elsewhere)
+  - Gemini, OKDeal project (`assets/.env`): new key uid `1abce71f…`; old `c34e3ad4…` to delete after a new app build is released
+  - Gemini, n8n project (`.env`, `lib/config/api_keys.dart`): new key uid `ee5ada62…`; old `1f07fc2a…` to delete after n8n workflows are checked
+  - New `ADMIN_DASHBOARD_SECRET` and `PHARMACY_EMAIL_WEBHOOK_SECRET` locally; server `.env` and the pharmacy webhook sender still use the old values
+  - Owner still to do in web dashboards: Stripe (test key), PayPal (sandbox), Apple VoIP key
 - Ledger cost access: owner will provide billing access later (Firebase/GCP, Agora, Twilio, Stripe); confirm whether Google Cloud budget alerts exist (Firebase is on Blaze, no spending cap)
 
 ## Resolved
