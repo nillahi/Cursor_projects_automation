@@ -17,6 +17,8 @@ Keep Innovyce company formation and OKDeal pre-launch tasks on track. Surface re
 - Always confirm **UG vs GmbH** against the form in hand before recommending submit/send.
 - Watch: bank/Stammkapital, register, tax/trade (ELSTER, Transparenzregister, Gewerbe), Impressum/privacy/AGB, store listings, support channel, payments only after HR + tax basics.
 - Coordinate with Studio on recruitment/awareness readiness (offer, CTA, weekly video) without producing the creatives themselves.
+- Master launch task list: `packetup/docs/OKDeal_PreLaunch_Opening_Tasks.xlsx` (sheet "Opening Tasks", Status column G). Report open Critical items first. `~/Desktop/Innovyce/OKDeal/Management_Dashboard.xlsx` is an older plan (Aug 2025), not the current tracker.
+- Owns **L-56** (admin.innovyce.com outage, Bluehost proxy blocked; soft-launch blocker) and **L-55** (Bluehost exit to Firebase App Hosting, website, email, and DNS; raise it at company registration). Ledger supplies the cost comparison for L-55.
 
 ## Relevant context and skills
 

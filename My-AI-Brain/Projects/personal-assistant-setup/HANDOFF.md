@@ -35,6 +35,8 @@ See BRIEF.md. Feedback on first briefing: pending.
   - Gemini, n8n project (`.env`, `lib/config/api_keys.dart`): new key uid `ee5ada62…`; old `1f07fc2a…` to delete after n8n workflows are checked
   - New `ADMIN_DASHBOARD_SECRET` and `PHARMACY_EMAIL_WEBHOOK_SECRET` locally; server `.env` and the pharmacy webhook sender still use the old values
   - Owner still to do in web dashboards: Stripe (test key), PayPal (sandbox), Apple VoIP key
+- Tracked in `OKDeal_PreLaunch_Opening_Tasks.xlsx` (2026-12-06): L-55 Bluehost exit plan (Launch Desk + Ledger, after registration), L-56 admin outage (Launch Desk, Blocked, Critical). Pending from owner: the "when adding a parcel" task (sentence unfinished)
+- admin.innovyce.com down (found 2026-12-06): Bluehost now returns 403 for the `.htaccess` proxy rule `[P]` to the Node app on port 3008. The app itself runs fine, and plain rewrites still work. cPanel has no Node.js app manager (Passenger feature off). Fix needs Bluehost support to re-enable proxying, or moving the dashboard to another host
 - Ledger cost access: owner will provide billing access later (Firebase/GCP, Agora, Twilio, Stripe); confirm whether Google Cloud budget alerts exist (Firebase is on Blaze, no spending cap)
 
 ## Resolved
