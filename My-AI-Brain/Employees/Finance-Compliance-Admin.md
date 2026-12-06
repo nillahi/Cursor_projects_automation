@@ -136,6 +136,8 @@ Plan B break-even: about 634 orders/month (about 29 per working day), expected f
 | Gmail read + send to hotmail | Verified in chat (2026-12-05) |
 | Business plan + cost notes in `packetup` | Read 2026-12-06 |
 | Innovyce checklist in `packetup` | Read 2026-12-05 |
+| App code on GitHub | `nillahi/myokApp` (private), so cloud agents can read it once the repo is connected |
+| Admin Dashboard Firebase usage page | Built by Nader (`ADMIN_Dashboard/src/lib/firebaseUsageReport.ts`): reads Cloud Monitoring usage (RTDB, Firestore, Storage, Functions) for 1–90 days and estimates EUR with fixed unit rates. An estimate, not an invoice. Covers Firebase only, not Agora, Twilio, Stripe, Maps, or Gemini. Ledger access not connected yet |
 | Google Cloud / Firebase billing console | Not connected; Nader will provide access later, which must work from Cursor Automations (cloud) while the Mac is offline |
 | Agora / Twilio / Stripe dashboards | Not connected |
 | Bank / PayPal dashboards | Not connected (by design) |
