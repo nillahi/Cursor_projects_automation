@@ -1,23 +1,23 @@
 # About me
 
-Starter fields only. "Not provided" means unknown. The assistant should ask only what helps the user's current task and update confirmed answers in place.
-
 ## Preferred name
 
-Not provided.
+Nader (Nader Ilahi for official forms).
 
 ## Relevant personal background
 
-Not provided. Add only what the user wants saved and what helps their work.
+Entrepreneur and technical author based around Hannover / Germany timezone. Builds the OKDeal mobile product under Innovyce; publishes Amazon KDP books on embedded systems / hardware; produces AI-assisted professional videos (scripts + ElevenLabs).
 
 ## Current personal goals
 
-Not provided.
+- Launch Innovyce / OKDeal successfully (company formation + product + driver growth).
+- Continuously raise Amazon book quality for students and reduce negative feedback.
+- Use video marketing to recruit drivers and grow OKDeal awareness on social media and YouTube.
 
 ## Relevant constraints
 
-Not provided. Ask about timezone only when dates, meetings, or schedules need it.
+Timezone: **Europe/Berlin**. Ask before assuming other zones for scheduling.
 
 ## Updates
 
-No confirmed information saved yet. When useful, note the date and what the user confirmed. Do not turn this section into a transcript.
+- 2026-12-05: Confirmed name, timezone, and three workstreams during AI Personal Assistant setup.
