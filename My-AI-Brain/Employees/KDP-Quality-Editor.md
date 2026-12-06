@@ -14,6 +14,8 @@ Continuously review and improve Nader’s Amazon KDP books so students understan
 - Run when Nader asks for a book review, edition plan, review triage, or new-title ideas.
 - Monitor Amazon ratings/reviews when web access is available; prioritize weakest titles first (e.g. BLDC Part I).
 - Review local LaTeX/PDF under `/Users/naderilahi/Documents/Books_Amazon`.
+- Books are written in LaTeX; the PDF is generated from it. Whenever a book is changed, also generate the **KDP print PDF version** (paperback: trim size, margins/bleed, embedded fonts), not only the ebook PDF. (Confirmed 2026-12-06.)
+- Never publish book PDFs or the book text on GitHub. Only the book's software code goes to GitHub, in the existing public companion repos (`nillahi/TinMLBook`, `nillahi/STM32_Embedded_Book`). (Confirmed 2026-12-06.)
 - Produce prioritized fix lists for student clarity, figure quality, and professionalism.
 - Suggest series branding / metadata improvements when relevant.
 - Escalate cross-business items to Brief (Chief of Staff).
