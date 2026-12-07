@@ -37,6 +37,7 @@ See BRIEF.md. Feedback on first briefing: pending.
   - Owner still to do in web dashboards: Stripe (test key), PayPal (sandbox), Apple VoIP key
 - 2026-12-06 security done: `main` of myokApp has no secret files (PR #16 merged 13:11). Deleted the old Firebase SA key `35253fad…` and the old Gemini keys (OKDeal `c34e3ad4…`; n8n `1f07fc2a…` already deleted 2026-11-07). Stripe/PayPal/Apple VoIP: owner later (test/sandbox)
 - Books agents (option B): 5 book agents + ideas + structure audit on the Mac. Config `_book_agent/agents.json` + **`MODEL_ROUTING.md` (money saver, 2026-12-07)**: cheapest sufficient model; escalate only when needed. Owner recharged Cursor (2026-12-07) so stronger models are available again — still must not default to Opus. Starters: `~/.local/share/nader-books-agent/`. Weekly Sunday 02:30 launchd.
+- Human-voice audit (2026-12-07): none of the 5 books fully meet HUMAN_VOICE.md yet. Best: Secure Firmware (8/8/8) but invented SensorCorp/LockSmart/MedTech Corp. Worst: STM32 (heavy “comprehensive/sophisticated/robust”). Report: Agent-Outputs/01-Catalog…/Human-Voice-Audit/2026-12-07/01-report.md
 - Ideas = expert market analyst (`grok-4.7-xhigh`), free scan, not sequels.
 - Cloud GitHub Automations: deferred (owner chose Mac parallel for now).
 - Tracked in `OKDeal_PreLaunch_Opening_Tasks.xlsx` (2026-12-06): L-55 Bluehost exit plan (Launch Desk + Ledger, after registration), L-56 admin outage (Launch Desk, Blocked, Critical). Pending from owner: the "when adding a parcel" task (sentence unfinished)
