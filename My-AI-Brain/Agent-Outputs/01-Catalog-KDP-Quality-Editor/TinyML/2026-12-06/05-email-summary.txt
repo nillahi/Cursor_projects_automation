@@ -1,0 +1,11 @@
+TinyML full quality pass completed (2026-12-06).
+
+Summary:
+- All 24 numbered chapters reviewed (critique in reports/2026-12-06-tinyml-full.md).
+- Regenerated figures: KWS confusion matrix, gesture confusion matrix (matches chapter labels), environmental plot title, CI/CD pipeline crop.
+- Small prose/layout fixes in tinyml_book.tex.
+- PDFs: _book_agent/output/tinyml/2026-12-06/tinyml_book_ebook.pdf and tinyml_book_kdp_print.pdf (245 pages). Book-folder PDFs not overwritten.
+
+Attached: changes.html with text diff and before/after figure pages.
+
+Your action items: flash/measure four TinMLBook projects, complete KWS MFCC on device, confirm BME688 hardware wording, KDP review of print PDF.

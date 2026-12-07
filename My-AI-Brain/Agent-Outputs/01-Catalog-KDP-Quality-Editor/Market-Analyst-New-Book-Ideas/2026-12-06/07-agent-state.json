@@ -1,0 +1,37 @@
+{
+  "next_number": 7,
+  "last_email_date": "2026-12-06",
+  "last_success": "2026-12-06",
+  "sent": [
+    {
+      "date": "2026-12-06",
+      "number": 1,
+      "title": "STM32G4 Motor Control Lab: From CubeMX to Sensorless FOC on Real Hardware"
+    },
+    {
+      "date": "2026-12-06",
+      "number": 2,
+      "title": "CAN on the Bench: Classical CAN, CAN FD, and the Faults a Debugger Hides"
+    },
+    {
+      "date": "2026-12-06",
+      "number": 3,
+      "title": "USB-C Power Delivery on the Bench"
+    },
+    {
+      "date": "2026-12-06",
+      "number": 4,
+      "title": "Ethernet on STM32: RMII, the PHY, and lwIP"
+    },
+    {
+      "date": "2026-12-06",
+      "number": 5,
+      "title": "LVGL on STM32: A UI That Fits in the RAM You Have"
+    },
+    {
+      "date": "2026-12-06",
+      "number": 6,
+      "title": "Ship the Cell: Charger, Protection, and a Fuel Gauge"
+    }
+  ]
+}

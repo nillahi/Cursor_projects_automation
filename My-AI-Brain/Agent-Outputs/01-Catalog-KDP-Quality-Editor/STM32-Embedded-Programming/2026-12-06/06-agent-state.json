@@ -1,0 +1,11 @@
+{
+  "book_id": "stm32",
+  "status": "in_progress",
+  "chapters_done": [],
+  "last_chapter": 0,
+  "last_success": null,
+  "model": "gpt-5.6-luna-high",
+  "runs": [],
+  "run_started": "2026-12-06",
+  "last_error": "usage_limit_primary_models_2026-12-06"
+}

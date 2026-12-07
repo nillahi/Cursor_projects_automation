@@ -1,0 +1,89 @@
+logical_page	physical_page	figures	captions	file
+1	23	2.1	How to read wiring figures.	before_p001.png
+3	25	2.2	Your first embedded system: immediate results, professional techniques	before_p003.png
+6	28	2.3, 2.4	First project: onboard LD2 and B1 (schematic). | First project: onboard LD2 and B1 (wiring).	before_p006.png
+13	35	2.5	Embedded systems across different application domains	before_p013.png
+15	37	2.6	Microcontroller architecture showing integrated components on a single chip	before_p015.png
+19	41	2.7	STM32 family positioning by performance and features	before_p019.png
+23	45	2.8	NUCLEO-F401RE board layout showing key components and connectors	before_p023.png
+34	56	3.1	Von Neumann architecture with shared memory and bus	before_p034.png
+35	57	3.2	Harvard architecture with separate instruction and data paths	before_p035.png
+36	58	3.3	CPU instruction pipeline showing the three fundamental stages	before_p036.png
+37	59	3.4	STM32 memory subsystem organization and CPU interface	before_p037.png
+39	61	3.5	Typical STM32F4 memory map showing address regions and their purposes	before_p039.png
+40	62	3.6	STM32 clock system showing sources, PLL, and distribution	before_p040.png
+42	64	3.7	ARM instruction set evolution showing Thumb-2 advantages	before_p042.png
+49	71	3.8	STM32 bus matrix enabling simultaneous access by multiple masters	before_p049.png
+50	72	3.9	STM32 boot sequence and memory selection process	before_p050.png
+51	73	3.10	STM32 GPIO port architecture and register organization	before_p051.png
+52	74	3.11	STM32 timer architecture showing different timer types and capabilities	before_p052.png
+53	75	3.12	UART/USART internal architecture and data flow	before_p053.png
+55	77	3.13	STM32 power domain architecture and management	before_p055.png
+56	78	3.14	STM32 documentation hierarchy and typical usage patterns	before_p056.png
+59	81	3.15	STM32CubeMX configuration workflow and code generation process	before_p059.png
+68	90	4.1	STM32 development environment ecosystem and tool integration	before_p068.png
+69	91	4.2	Complete STM32 development workflow from concept to deployment	before_p069.png
+72	94	4.3	Windows installation process flow with verification steps	before_p072.png
+73	95	4.4	Workspace organization and project management structure	before_p073.png
+74	96	4.5	STM32CubeIDE interface layout and functional areas	before_p074.png
+75	97	4.6	ST-LINK driver installation and verification process	before_p075.png
+77	99	4.7	STM32 project creation workflow and generated structure	before_p077.png
+80	102	4.8	Complete build process from source code to programmed microcontroller	before_p080.png
+85	107	4.9	Debug configuration options and advanced debugging capabilities	before_p085.png
+88	110	4.10	Professional project structure for maintainable STM32 development	before_p088.png
+91	113	4.11	Visual Studio Code setup components for STM32 development	before_p091.png
+101	123	4.12	Comprehensive project documentation structure for professional development	before_p101.png
+106	128	5.1	STM32 software architecture showing abstraction layers	before_p106.png
+107	129	5.2	STM32 core architecture showing subsystem integration and bus connectivity	before_p107.png
+108	130	5.3	STM32F4 Flash memory sector organization and usage patterns	before_p108.png
+110	132	5.4	STM32 bus matrix enabling concurrent access by multiple masters	before_p110.png
+111	133	5.5	STM32 clock system showing sources, PLL, and distribution	before_p111.png
+113	135	5.6	NVIC architecture showing interrupt flow and priority management	before_p113.png
+117	139	5.7	DMA controller architecture showing data flow and transfer capabilities	before_p117.png
+131	153	5.8	SWD debug interface showing connections and capabilities	before_p131.png
+156	178	6.1	Complete STM32 clock tree showing sources, PLL, and distribution	before_p156.png
+162	184	6.2	Dynamic clock scaling scenarios and power consumption relationship	before_p162.png
+166	188	6.3, 6.4	STM32 power domain organization with clear separation and connections | Power consumption characteristics by operating mode	before_p166.png
+167	189	6.5	Power consumption vs wake-up time for different STM32 power modes	before_p167.png
+172	194	6.6	RTC architecture showing clock sources and functional blocks	before_p172.png
+176	198	6.7	STM32 voltage scaling regions and frequency limits	before_p176.png
+182	204	7.1	STM32 GPIO port architecture showing pin organization and registers	before_p182.png
+194	216	7.2	GPIO alternate function multiplexing and peripheral connections	before_p194.png
+204	226	7.3, 7.4	STM32 GPIO electrical characteristics organized by function | GPIO design guidelines and best practices	before_p204.png
+208	230	8.1	Interrupt concept: normal execution is interrupted to handle urgent events	before_p208.png
+209	231	8.2	Polling vs Interrupts: efficiency and responsiveness comparison	before_p209.png
+210	232	8.3	Simple interrupt example: button press triggers immediate LED response	before_p210.png
+213	235	8.4	EXTI lab: LD2 plus external LED on PA6 (schematic).	before_p213.png
+214	236	8.5	EXTI lab: LD2 plus external LED on PA6 (wiring).	before_p214.png
+217	239	8.6	Interrupt priority system explained with real-world analogies	before_p217.png
+218	240	8.7	NVIC architecture with clean organization and clear data flow	before_p218.png
+220	242	8.8	EXTI system: from external events to CPU interrupts	before_p220.png
+228	250	8.9	Timer interrupts provide precise, automatic timing for multiple tasks	before_p228.png
+238	260	8.10	STM32 exception hierarchy with clear fault escalation and recovery	before_p238.png
+246	268	9.1	Timers coordinate multiple system components with perfect timing	before_p246.png
+249	271	9.2	Timer blink: same wiring as first project (schematic).	before_p249.png
+250	272	9.3	Timer blink: same wiring as first project (wiring).	before_p250.png
+253	275	9.4	Breaking down the fast STM32 clock to get useful timing	before_p253.png
+254	276	9.5	STM32 timer classification and common architecture	before_p254.png
+255	277	9.6	PWM creates analog-like control using fast digital switching	before_p255.png
+258	280	9.7, 9.8	PWM LED dimmer on PA6 (TIM3\_CH1) (schematic). | PWM LED dimmer on PA6 (TIM3\_CH1) (wiring).	before_p258.png
+260	282	9.9	Servo motor control using precise PWM timing	before_p260.png
+263	285	9.10	Servo on PA7 (TIM3\_CH2) with external 5V (schematic).	before_p263.png
+264	286	9.11	Servo on PA7 (TIM3\_CH2) with external 5V (wiring).	before_p264.png
+269	291	10.1	ADC and DAC bridge the gap between analog sensors/actuators and digital processing	before_p269.png
+274	296	10.2, 10.3	ADC voltmeter: potentiometer on PA0 (schematic). | ADC voltmeter: potentiometer on PA0 (wiring).	before_p274.png
+283	305	10.4, 10.5	Analog out via PWM+RC (F401 has no DAC) (schematic). | Analog out via PWM+RC (F401 has no DAC) (wiring).	before_p283.png
+290	312	11.1	STM32 USART architecture showing transmit and receive paths	before_p290.png
+293	315	11.2, 11.3	UART via ST-LINK VCP (USART2 PA2/PA3) (schematic). | UART via ST-LINK VCP (USART2 PA2/PA3) (wiring).	before_p293.png
+303	325	11.4	SPI master controlling multiple slaves with shared clock and data lines	before_p303.png
+306	328	11.5, 11.6	SPI OLED (SSD1306) --- Edition 3 pinout (schematic). | SPI OLED (SSD1306) --- Edition 3 pinout (wiring).	before_p306.png
+314	336	11.7	I2C BMP280 on Arduino D15/D14 (PB8/PB9) (schematic).	before_p314.png
+315	337	11.8	I2C BMP280 on Arduino D15/D14 (PB8/PB9) (wiring).	before_p315.png
+319	341	11.9	CAN transceiver on PA11/PA12 (schematic).	before_p319.png
+320	342	11.10	CAN transceiver on PA11/PA12 (wiring).	before_p320.png
+322	344	11.11	USB CDC on Nucleo user USB connector (schematic).	before_p322.png
+323	345	11.12	USB CDC on Nucleo user USB connector (wiring).	before_p323.png
+332	354	12.1	Smart Environmental Monitor system architecture	before_p332.png
+337	359	12.2	Digital Audio Synthesizer architecture with multiple voices and effects	before_p337.png
+343	365	12.3	Intelligent Motor Control System with comprehensive feedback and safety	before_p343.png
+360	382	13.1	Debugging Embedded Systems Like a Pro: Hardware and Firmware Troubleshooting	before_p360.png

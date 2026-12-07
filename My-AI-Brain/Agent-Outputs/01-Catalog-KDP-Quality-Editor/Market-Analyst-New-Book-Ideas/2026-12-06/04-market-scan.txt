@@ -1,0 +1,32 @@
+Market scan — 2026-12-06
+Expert market analyst (ideas batch). Areas checked, signals kept, ideas discarded.
+No replies from Nader since 2026-12-06 (read_replies.py). Ideas #1 (STM32G4 FOC) and #2 (CAN FD bench) stay waiting. This batch does not extend them, and it does not extend BLDC Part I, the STM32 intro book, Think Like an Expert Hardware Designer, Secure Firmware, or TinyML.
+
+Areas checked
+- Amazon.com book listings actually opened: USB Complete 5th ed (Axelson, 2015), uC/TCP-IP on STM32F107 (Légaré, 2010), Battery Management Systems Vol. 1 (Plett, 2015), Batteries in a Portable World 4th ed (Buchmann, 2017), Electromagnetic Compatibility Engineering (Ott, 2009).
+- Amazon.de hardware actually opened: Adafruit HUSB238 PD breakout; RIIEYOCA PD trigger 4-pack (price on the saved listing).
+- DigiKey opened: NUCLEO-H743ZI2 marked obsolete; manufacturer substitute NUCLEO-H753ZI.
+- Official text opened: Directive (EU) 2022/2380 (EUR-Lex). Commission common-charger page seen via search.
+- Jobs opened: Nextpower Firmware Engineer — Power Conversion (Workday, still open, end date 4 Jan 2027). A Hikinex “USB-C Power Delivery” firmware posting was opened and is closed.
+- Courses/forums: FastBit Udemy “STM32-LTDC, LCD-TFT, LVGL” page; Reddit threads on lwIP, PD triggers, battery courses, LVGL tearing; Goodreads page for Buchmann.
+- Also scanned, then discarded (below): Zephyr RTOS books 2024–2026, Ken Wyatt EMC trilogy, Modbus KDP titles from 2020 and 2026, generic secure-boot/OTA (already a row and already a published book).
+
+Signals that survived
+1. USB-C PD. Phones and the other common-charger categories have needed USB-C since 28 Dec 2024. Laptops since 28 Apr 2026. Above 5 V, 3 A, or 15 W the device must implement USB Power Delivery (Directive (EU) 2022/2380, Annex Ia). Amazon.de sells the hardware anyway: RIIEYOCA 4-pack €8.99 (4.6/17); Adafruit HUSB238 €18.95, rank #138 in USB Port Cards, and a 1-star review that the board “kann nur bis 28V” — buyers do not know what was negotiated. Reddit (May and March 2026) is full of decoy boards stuck at 5 V or dead on C-to-C. USB Complete is still #12 in Device Drivers (4.5/91, Books rank #1,047,844) but it is a 2015 Visual C# host book. Nader’s hardware book only sizes a 5 V sink with a 5.1 kΩ Rd. His STM32 book’s USB section is a CDC introduction.
+
+2. STM32 Ethernet / lwIP. The only STM32 TCP book still on Amazon is Légaré 2010: Micrium μC/TCP-IP, STM32F107, 5.0 from 1 rating, Books rank #7,753,766. ST’s own community umbrella post (opened via search extract) lists years of HAL/lwIP failures: Tx deadlock, RMII not enabled, CubeMX PHY config, H7 cache/MPU. Reddit still matches that in 2024 and 2025 (“broken beyond repair”, “nightmare after nightmare”, hard faults). DigiKey: NUCLEO-H743ZI2 obsolete; NUCLEO-H753ZI in stock at $40.81 (928 units on the page opened). Nextpower’s open req (posted 16 days before this scan) says “Integrate Ethernet, TCP/IP stacks (lwIP)”. The STM32 book’s protocol chapter is UART, SPI, I2C, a CAN intro, and a USB intro. No Ethernet chapter.
+
+3. One-cell battery integration (charger IC, protection, fuel gauge). Plett Vol. 1 (2015) is 4.9/20 and Books rank #1,767,676, used about GBP 86: physics-based cell models, zero ratings at 3 stars or below. Buchmann 4th ed (2017) is 4.6/143 at GBP 23.19 and is subtitled for non-engineers; Goodreads readers call it dry and “not a crash course”. Reddit r/embedded 27 Sep 2025: the asker wants BMS chips and a safe schematic; the top reply is “I don’t know of any specific courses.” Amazon.de sells the opposite of a book: AZDelivery TP4056 €4.99 with 1,506 ratings; a TP4056+DW01 module €6.68 (3.8/38); Eckstein lists a MAX17048 gauge at €7.95. The hardware book’s power chapter is a USB-C 5 V budget and LDOs, not a cell.
+
+4. LVGL on STM32. FastBit’s STM32 LTDC + LVGL course is 4.8 from 494 ratings, 8 h 3 min, updated 11/2026 (page opened). English STM32 book with a visible rating: not found. Closest books are German ESP32 (Edenhauser, Jun 2025, 4.6/7, Arduino) and Spanish ESP32 (Domínguez Mínguez, Marcombo, 3 Oct 2026, 352 pp, $52.57, no rating on the page seen). Reddit Oct 2025 (51 points): “LVGL is powerful but feels a bit heavy for tiny devices.” May 2025: “I get terrible screen-tearing.” The hardware book’s display chapter is SPI/I2C, backlight, and buttons, not a partial-buffer UI.
+
+Discarded (weak or already owned)
+- Zephyr “production” books. Eliasz, Apress, Sep 2024; Leanpub nRF52840 guide; “Zephyr RTOS Engineering” independently published 21 Aug 2026 at $18.99; a 2026 Nordic BLE/Matter title. The shelf is crowded and the price is already at the bottom. Not a gap.
+- EMC pre-compliance lab. Ott (2009) is 4.8/124, Books rank #287,178, #74 in Electrical & Electronic Circuits, still about GBP 62.50, and readers call it the bible. Wyatt’s kit book (2nd ed, Jun 2022) is 4.5/17 at $29.95 and already teaches the cheap-probe bench. A new EMC lab would be a third voice in a category that is loved, not empty. Also too close to layout material in the hardware book.
+- Modbus / RS-485. Goldstein 2020 is 51 pages at 3.3/4. April 2026 and later KDP titles (“Industrial Serial Port…”, “Understanding Modbus”) showed no usable rating on the pages seen. Real gap in quality, poor gap in attention: a new €35 book would sit next to unread €20 titles.
+- Secure boot / signed OTA / CRA workbook. Secure Firmware already has MCUboot, STM32 OTA, and nRF5340 BLE OTA. A compliance pamphlet would be a companion. Left as the existing unsent row, not re-pitched.
+- Motor power-stage layout. Already an unsent row, and it reads as a BLDC/hardware sequel. Not re-pitched.
+- Rust-for-embedded and FreeRTOS-on-STM32. Free official or bestseller material already teaches them (Hands-On RTOS was visible in the C Programming bestseller list). Author fit for a first Rust book is weaker than the four kept.
+
+How the four were chosen
+Different buyers: product electrical (PD), network firmware (Ethernet), UI firmware (LVGL), battery hardware (one cell). None is “Part II” of a live title. Sales cases in the batch JSON are labelled illustrative estimates. Ranks and review counts above are from the pages opened on 2026-12-06. Where a rank was not on the page, it is not invented.

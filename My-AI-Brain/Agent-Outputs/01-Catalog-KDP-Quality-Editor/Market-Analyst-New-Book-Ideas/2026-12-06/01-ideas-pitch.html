@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>4 book ideas with a sales case – 2026-12-06</title>
+<style>
+  :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f8fafc; --card:#fff; }
+  body { font-family: "Source Sans 3", "Segoe UI", sans-serif; color:var(--ink); background:var(--bg);
+         margin:0; line-height:1.45; }
+  .wrap { max-width:980px; margin:0 auto; padding:28px 20px 60px; }
+  header.hero { background:linear-gradient(135deg,#0f172a,#1e3a5f); color:#fff; padding:36px 28px; border-radius:16px; }
+  header.hero h1 { margin:0 0 8px; font-size:1.8rem; }
+  header.hero p { margin:0; opacity:.9; max-width:70ch; }
+  .meta { margin-top:14px; font-size:.9rem; opacity:.8; }
+  h2 { margin:0 0 6px; font-size:1.45rem; }
+  h3 { margin:22px 0 8px; font-size:1.05rem; }
+  .sub { color:var(--muted); margin:0 0 12px; }
+  .pitch { font-size:1.05rem; }
+  .idea { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px;
+           margin:28px 0; box-shadow:0 1px 2px rgba(15,23,42,.04); }
+  .idea-head .badge { display:inline-block; background:#dbeafe; color:#1d4ed8; font-weight:700;
+           font-size:.75rem; padding:3px 8px; border-radius:999px; margin-bottom:8px; }
+  .grid2 { display:grid; grid-template-columns:1.2fr .8fr; gap:18px; }
+  @media (max-width:800px) { .grid2 { grid-template-columns:1fr; } }
+  .card { background:#f1f5f9; border-radius:12px; padding:14px 16px; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; background:#fff; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#f8fafc; }
+  .bar-row { display:grid; grid-template-columns:110px 1fr 140px; gap:8px; align-items:center; margin:6px 0; }
+  .bar-label { font-size:.85rem; color:var(--muted); }
+  .bar-track { height:10px; background:#e2e8f0; border-radius:999px; overflow:hidden; }
+  .bar-fill { height:100%; border-radius:999px; }
+  .bar-val { font-size:.82rem; font-variant-numeric:tabular-nums; }
+  .signals .src, .fine { color:var(--muted); font-size:.85rem; }
+  .quotes li { margin-bottom:6px; font-style:italic; }
+  .cta { background:#ecfdf5; border:1px solid #a7f3d0; border-radius:14px; padding:18px 20px; margin-top:28px; }
+  .cta strong { color:#047857; }
+  .rank { margin:22px 0; }
+  .lab { margin:10px 0 0; font-size:.9rem; color:var(--muted); }
+  .newvs { color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>4 book ideas with a sales case – 2026-12-06</h1>
+    <p>Opened Amazon.com and Amazon.de listings, DigiKey, EUR-Lex, a live firmware job, a Udemy course page, and recent Reddit threads. The shelf is crowded for Zephyr and for cheap EMC kit books, and Nader already covers motors, a general STM32 intro, one hardware product, secure boot, and TinyML. What is still thin is a CC-line USB Power Delivery lab, an STM32 Ethernet/lwIP lab, an English STM32 LVGL lab, and a one-cell charger-plus-gauge lab that is not cell physics and not a €5 TP4056 pamphlet.</p>
+    <div class="meta">Prepared for Nader Ilahi · 2026-12-06 · Expert market analyst · Not sequels to existing titles</div>
+  </header>
+
+  <section class="rank card">
+    <h2>Batch ranking by sales potential</h2>
+    <table>
+      <thead><tr><th>#</th><th>Idea</th><th>Sales</th><th>Demand</th><th>Gap</th><th>Base year-1 case*</th></tr></thead>
+      <tbody><tr><td>1</td><td><a href='#idea-3'>USB-C Power Delivery on the Bench</a></td><td>8/10</td><td>9/10</td><td>8/10</td><td>450 copies → ~€5,511/yr*</td></tr><tr><td>2</td><td><a href='#idea-4'>Ethernet on STM32: RMII, the PHY, and lwIP</a></td><td>8/10</td><td>8/10</td><td>9/10</td><td>420 copies → ~€5,438/yr*</td></tr><tr><td>3</td><td><a href='#idea-5'>LVGL on STM32: A UI That Fits in the RAM You Have</a></td><td>7/10</td><td>8/10</td><td>7/10</td><td>400 copies → ~€4,899/yr*</td></tr><tr><td>4</td><td><a href='#idea-6'>Ship the Cell: Charger, Protection, and a Fuel Gauge</a></td><td>7/10</td><td>7/10</td><td>8/10</td><td>350 copies → ~€4,041/yr*</td></tr></tbody>
+    </table>
+    <p class="fine">*Illustrative KDP economics to compare ideas — not a guarantee.</p>
+  </section>
+
+  
+    <section class="idea" id="idea-3">
+      <div class="idea-head">
+        <div class="badge">Idea #3</div>
+        <h2>USB-C Power Delivery on the Bench</h2>
+        <p class="sub">CC negotiation, contracts, and why the trigger stays at 5 V</p>
+      </div>
+
+      <div class="grid2">
+        <div>
+          <h3>Who buys this</h3>
+          <p>A product engineer or serious maker who must take more than 5 V from USB-C, or who has to explain a failed PD contract. They already own a charger and a €10–20 trigger board. They do not own a CANoe-style USB-PD analyzer.</p>
+          <h3>Problem they feel</h3>
+          <p>Decoy boards negotiate nothing, or only one CC pin, and the output sits at 5 V. The book people still buy (USB Complete, 2015) teaches a Windows host in C#, not the CC waveform, the PDO list, or a sink they can scope.</p>
+          <h3>The pitch</h3>
+          <p class="pitch">Directive (EU) 2022/2380 has required USB-C on phones and a long list of portable gear since 28 December 2024, and on laptops since 28 April 2026. If the product charges above 5 V, 3 A, or 15 W, it must implement USB Power Delivery. Amazon.de is already selling the hardware without a lab book: a 4-pack of PD triggers is €8.99 (4.6 from 17 ratings) and Adafruit’s HUSB238 breakout is €18.95, rank #138 in USB Port Cards. The durable book in the category, Jan Axelson’s USB Complete, 5th edition (March 2015), is still #12 in Device Drivers and #167 in Computer Hardware Peripherals, with 4.5 from 91 ratings and a Books rank of #1,047,844 — proof the topic stays visible for a decade — but reviewers say it is an abridged spec, and the code is Visual C#. A scope lab on CC1/CC2, dead-battery behavior, and a contract that actually leaves 5 V is the book that listing does not replace.</p>
+        </div>
+        <div class="card">
+          <h3>Investment scores</h3>
+          
+    <div class="bar-row">
+      <div class="bar-label">Demand</div>
+      <div class="bar-track"><div class="bar-fill" style="width:90%;background:#2563eb"></div></div>
+      <div class="bar-val">9/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Market gap</div>
+      <div class="bar-track"><div class="bar-fill" style="width:80%;background:#7c3aed"></div></div>
+      <div class="bar-val">8/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Author fit</div>
+      <div class="bar-track"><div class="bar-fill" style="width:80%;background:#0891b2"></div></div>
+      <div class="bar-val">8/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Sales potential</div>
+      <div class="bar-track"><div class="bar-fill" style="width:80%;background:#059669"></div></div>
+      <div class="bar-val">8/10</div>
+    </div>
+          <p class="lab">Lab hardware ≈ €45</p>
+        </div>
+      </div>
+
+      <h3>Why this can sell — facts</h3>
+      <ul class="signals"><li><strong>Law in force:</strong> USB-C required for the common-charger device list since 28 Dec 2024, and for laptops since 28 Apr 2026. Above 5 V, 3 A, or 15 W the device must incorporate USB Power Delivery (EN IEC 62680-1-2). <span class='src'>(https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2380)</span></li><li><strong>Hardware already selling:</strong> RIIEYOCA PD trigger 4-pack, €8.99 (list €9.99), 4.6 from 17 ratings. Adafruit HUSB238 dummy, €18.95, 3.4 from 4 ratings, Amazon.de rank #82,186 in Computer &amp; Accessories and #138 in USB Port Cards. <span class='src'>(https://www.amazon.de/dp/B0FNQNY8PT and https://www.amazon.de/dp/B0DW8KLQ8Y)</span></li><li><strong>Boards failing in public:</strong> May 2026 thread: a buyer of five trigger boards wrote that none worked and all showed 5 V. March 2026 thread: C-to-C negotiation collapses to about 0.5–1.5 V while USB-A “quick charge” still looks alive. A reply points out there is no USB PD on USB-A because there are no CC lines. <span class='src'>(https://www.reddit.com/r/AskElectronics/comments/1tqvr22/usbc_pd_trigger_only_delivers_5v/ and https://www.reddit.com/r/UsbCHardware/comments/1s6g5nj/pd_trigger_module_negotiation_issue/)</span></li><li><strong>The job title exists:</strong> A posting titled “Embedded Firmware/Software Engineer, USB-C Power Delivery” (Hikinex / Fastwater) was opened on 2026-12-06 and is already closed. The title itself is the signal: PD is specific enough to hire for. Do not treat that req as still open. <span class='src'>(https://recruiting.breezy.hr/p/f02a79069264-embedded-firmware-software-engineer-usb-c-power-delivery-for-fastwater-staffing-and-recruiting)</span></li></ul>
+
+      <h3>Competing books (and why they leave money on the table)</h3>
+      <table>
+        <thead><tr><th>Title</th><th>Year</th><th>Rating / reviews</th><th>Rank / signal</th><th>Weakness</th></tr></thead>
+        <tbody><tr><td>USB Complete: The Developer’s Guide, 5th ed (Jan Axelson)</td><td>2015</td><td>4.5 / 91 reviews</td><td>Books rank #1,047,844; #12 in Device Drivers; #167 in Computer Hardware Peripherals; #104 in C# Programming (Amazon.com page opened 2026-12-06). List price shown as $54.95; marketplace copies from $18.94.</td><td>Host examples are Visual C#. Power Delivery in this edition is the early Type-C story, not a bench lab of CC traffic, e-marked cables, or a sink that must request 9–20 V. A customer summary on the page: “Basically an abridged version of the spec - not much extra insight added.”</td></tr><tr><td>USB Complete, 4th ed (Jan Axelson)</td><td>2009</td><td>4.1 / 111 reviews</td><td>Rating and review count from the Amazon.com listing surfaced in search on 2026-12-06 (ISBN 1931448086). Rank not copied because that page view did not show a current BSR.</td><td>Pre-Type-C as a design center. Jerry Robison, 3 stars, 9 July 2012: “An overview for engineering managers” and “Its not possible that a device engineer would make suitable progress if relying solely on this book.”</td></tr></tbody>
+      </table>
+
+      <h3>What angry / disappointed buyers say</h3>
+      <ul class="quotes"><li>“Basically an abridged version of the spec - not much extra insight added. (Amazon customer theme on USB Complete, 5th ed)”</li><li>“Its not possible that a device engineer would make suitable progress if relying solely on this book. (Jerry Robison, 3 stars, USB Complete 4th ed, 9 July 2012)”</li><li>“I bought 5pk of the triggers with the green screw terminals and dip switches. NONE of them worked. All of them showed 5 volts. (Reddit r/AskElectronics, 29 May 2026)”</li><li>“kann nur bis 28V (Elias Schaufler, 1 star, Adafruit HUSB238 on Amazon.de, 12 January 2026 — a buyer who cannot tell a negotiated contract from a voltage limit)”</li></ul>
+
+      <h3>Year-1 sales case (illustrative)</h3>
+      <div class="card"><div class="bar-row">
+              <div class="bar-label">Conservative</div>
+              <div class="bar-track"><div class="bar-fill" style="width:20%;background:#6b7280"></div></div>
+              <div class="bar-val">180 copies ≈ €2,204/yr*</div>
+            </div>
+<div class="bar-row">
+              <div class="bar-label">Base case</div>
+              <div class="bar-track"><div class="bar-fill" style="width:50%;background:#2563eb"></div></div>
+              <div class="bar-val">450 copies ≈ €5,511/yr*</div>
+            </div>
+<div class="bar-row">
+              <div class="bar-label">Upside</div>
+              <div class="bar-track"><div class="bar-fill" style="width:100%;background:#059669"></div></div>
+              <div class="bar-val">900 copies ≈ €11,022/yr*</div>
+            </div><p class='fine'>*Illustrative only: copies × €34.99 list × ~35% author share. Assumptions: Illustrative estimates, not a forecast. Axelson’s 2015 book is still #12 in Device Drivers with 91 ratings, so a USB title can stay listed for years, but Books rank #1,047,844 is not mass-market velocity. The copy range assumes a lab book converts a fraction of engineers who already buy €9–19 trigger boards, helped by the laptop rule that has been in force since April 2026. It does not assume buyers of the existing STM32 book cross over. Upside needs a visible rank in Device Drivers or a German electronics category. Marketplace prices on Axelson (about $19–28) cap how far above €35 this can sit..</p></div>
+
+      <div class="grid2">
+        <div>
+          <h3>Why invest now</h3>
+          <ul><li>The laptop USB-C / USB PD rule has applied since 28 April 2026. This is a dated demand spike, not a someday trend.</li><li>Trigger boards already clear at €8.99 (4-pack, 17 ratings) and €18.95 (Adafruit, #138 in USB Port Cards). The teaching gap is the contract, not the connector.</li><li>The incumbent book is 2015, still ranked, and written for a C# host. That is a weakness a bench book can occupy without pretending Axelson has no audience.</li></ul>
+        </div>
+        <div>
+          <h3>Risks (honest)</h3>
+          <ul><li>PD 3.1 and EPR (28 V / 48 V) move. Screenshots of one controller (HUSB238, FUSB302, or STM32 UCPD) will date. The book has to teach the scope method, not one silicon errata sheet.</li><li>Makers who are happy with a DIP-switch board will not pay €35. The buyer is the person whose board stayed at 5 V.</li><li>Nader’s hardware book already designs a 5 V USB-C sink with Rd = 5.1 kΩ. If the new book repeats that chapter, reviewers will call it a sequel. The lab has to start where that chapter stops: multi-voltage contracts.</li><li>A closed PD-firmware job post is not a headcount statistic. Hiring demand is real but not measured as a number of openings in this scan.</li></ul>
+        </div>
+      </div>
+
+      <h3>Draft outline</h3>
+      <ol><li>Ch 1 — What 5 V on VBUS actually means, and what it does not</li><li>Ch 2 — CC pins, Rd/Rp, orientation, and a dead-battery start</li><li>Ch 3 — PDO and RDO: reading a contract instead of trusting a DIP switch</li><li>Ch 4 — Scope lab: BMC on CC, the good packet and the silent one</li><li>Ch 5 — C-to-C versus A-to-C, e-marked cables, and the 3 A ceiling</li><li>Ch 6 — A sink you can talk to (HUSB238 or STM32 UCPD) and the I2C status that matches the scope</li><li>Ch 7 — Faults: 5 V only, flashing LED, 0.5 V collapse, one orientation dead</li><li>Ch 8 — What the EU common-charger rule requires a product to state, in watts, not slogans</li></ol>
+      <p class="newvs">The hardware book uses USB-C as a 5 V power inlet for one hub, including the 5.1 kΩ CC pulldown and VBUS protection. The STM32 book’s USB section is a device-class introduction (CDC on PA11/PA12). Neither walks a Power Delivery contract, a CC trace, or a trigger that fails on C-to-C. This is a protocol-and-debug lab, not another power-tree chapter and not a repeat of the CAN or motor books.</p>
+    </section>
+    
+    <section class="idea" id="idea-4">
+      <div class="idea-head">
+        <div class="badge">Idea #4</div>
+        <h2>Ethernet on STM32: RMII, the PHY, and lwIP</h2>
+        <p class="sub">From a silent link LED to a ping that survives the cache</p>
+      </div>
+
+      <div class="grid2">
+        <div>
+          <h3>Who buys this</h3>
+          <p>A firmware engineer who enabled Ethernet in CubeMX on an H7 Nucleo, got a link LED, and still cannot answer ARP. They have used sockets on Linux. They have not placed DMA descriptors in the right SRAM or marked that region non-cacheable.</p>
+          <h3>Problem they feel</h3>
+          <p>ST’s generated lwIP project has failed in public for years, for reasons that look like “the network is down” and are actually MPU, cache line, PHY address, or pin speed. The only STM32 TCP book still sold teaches a different stack on a different chip from 2010.</p>
+          <h3>The pitch</h3>
+          <p class="pitch">Christian Légaré’s uC/TCP-IP and the STM32F107 (June 2010, 926 pages) is 5.0 from a single rating and sits at Books rank #7,753,766 (#162 in TCP-IP). It is a Micrium stack on a board generation that is gone. Meanwhile the failure mode is current: a June 2025 Reddit thread (8 points, 20 comments) describes three weeks on an STM32H735, a cache that had to be disabled before ST’s sample would stop crashing, and forum posts “dating back nearly a decade.” An October 2024 reply states the ST lwIP port “is broken beyond repair” without manual fixes. DigiKey lists NUCLEO-H743ZI2 as obsolete and the recommended NUCLEO-H753ZI at $40.81 with 928 in stock, so the lab board is a normal purchase, not a museum part. Nextpower’s firmware req, still open with an end date of 4 January 2027, asks the hire to integrate lwIP. A short book that gets to a real ping, then shows the cache bug on purpose, sells to people who are already paying in weeks.</p>
+        </div>
+        <div class="card">
+          <h3>Investment scores</h3>
+          
+    <div class="bar-row">
+      <div class="bar-label">Demand</div>
+      <div class="bar-track"><div class="bar-fill" style="width:80%;background:#2563eb"></div></div>
+      <div class="bar-val">8/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Market gap</div>
+      <div class="bar-track"><div class="bar-fill" style="width:90%;background:#7c3aed"></div></div>
+      <div class="bar-val">9/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Author fit</div>
+      <div class="bar-track"><div class="bar-fill" style="width:80%;background:#0891b2"></div></div>
+      <div class="bar-val">8/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Sales potential</div>
+      <div class="bar-track"><div class="bar-fill" style="width:80%;background:#059669"></div></div>
+      <div class="bar-val">8/10</div>
+    </div>
+          <p class="lab">Lab hardware ≈ €50</p>
+        </div>
+      </div>
+
+      <h3>Why this can sell — facts</h3>
+      <ul class="signals"><li><strong>ST’s own bug list:</strong> An ST community umbrella thread collects multi-year Ethernet/lwIP failures: Tx deadlock, missing barriers, RMII left disabled, CubeMX PHY configuration, broken no-RTOS generation, and on F7/H7 a flawed MPU plus RX buffers not aligned to the 32-byte cache line. <span class='src'>(https://community.st.com/stm32-mcus-embedded-software-32/how-to-make-ethernet-and-lwip-working-on-stm32-49890)</span></li><li><strong>Still happening in 2025:</strong> 10 June 2025, r/embedded, 8 points and 20 comments: three weeks on an STM32H735, sample code crashes unless the data cache is disabled, then multicast is filtered before the stack sees it. A reply with 11 points: Ethernet is DMA, the MPU region must be non-cacheable, and ST’s Ethernet history is poor. <span class='src'>(https://www.reddit.com/r/embedded/comments/1l7wvol/stm32hal_lwip_venting/)</span></li><li><strong>Earlier hard-fault thread:</strong> 25 May 2023, 14 points and 32 comments: CubeMX Rx-buffer address cannot be set, project hard-faults, and a later comment notes CubeMX sets RMII pin speed to “very low.” <span class='src'>(https://www.reddit.com/r/embedded/comments/13rcrqf/stm32h723zg_creating_tcpip_with_lwip_but_cannot/)</span></li><li><strong>Hiring:</strong> Nextpower, Firmware Engineer — Power Conversion, Sorocaba, posted 16 days before this scan, applications through 4 Jan 2027: “Integrate Ethernet, TCP/IP stacks (lwIP), and communication protocols such as CAN and Modbus.” <span class='src'>(https://nextracker.wd5.myworkdayjobs.com/nextpower_careers/job/Firmware-Engineer---Power-Conversion_NX-5084)</span></li><li><strong>Board price:</strong> NUCLEO-H743ZI2 is obsolete at DigiKey. Recommended substitute NUCLEO-H753ZI: $40.81, 928 in stock on the page opened. Lab cost of €50 is a round estimate (board plus cable), not a euro conversion presented as a quote. <span class='src'>(https://www.digikey.com/en/products/detail/stmicroelectronics/NUCLEO-H743ZI2/10130892)</span></li></ul>
+
+      <h3>Competing books (and why they leave money on the table)</h3>
+      <table>
+        <thead><tr><th>Title</th><th>Year</th><th>Rating / reviews</th><th>Rank / signal</th><th>Weakness</th></tr></thead>
+        <tbody><tr><td>uC/TCP-IP and the STMicroelectronics STM32F107 (Christian Légaré)</td><td>2010</td><td>5.0 / 1 reviews</td><td>Books rank #7,753,766; #162 in TCP-IP; #805 in C Programming Language (Amazon.com page opened 2026-12-06). Used copies advertised from $8.59 to $80.07.</td><td>Micrium μC/TCP-IP, not lwIP. The companion board is the STM32F107. One rating in sixteen years is not an audience. It cannot explain H7 D-cache, linker placement at 0x30000000, or CubeMX PHY mistakes.</td></tr></tbody>
+      </table>
+
+      <h3>What angry / disappointed buyers say</h3>
+      <ul class="quotes"><li>“I started adding ethernet support to my project 3 weeks ago. I&#x27;m testing against an STM32H735 discovery kit, and it has been nightmare after nightmare. I&#x27;ve discovered that the only way to get the sample code from ST to run without crashing is by disabling the data cache -- that was a week of work. (Reddit, 10 June 2025)”</li><li>“The LWIP implementation from ST is broken beyond repair. For many many years now. Without a lot of manual adjustments it will not run out of the box. (Reddit, 28 October 2024)”</li><li>“I tried to create my own project, initializing eth, lwIp and cortex 7 on cubeMx like controllersTech does but I always get hardfaults. (Reddit, 25 May 2023)”</li><li>“If, after you have solved your memory problems, it still does not work, make sure that the RMII pins&#x27; speed is set to &quot;very high&quot;. CubeMX likes to set them to &quot;very low&quot; for some reason. (Reddit reply, 25 May 2023)”</li></ul>
+
+      <h3>Year-1 sales case (illustrative)</h3>
+      <div class="card"><div class="bar-row">
+              <div class="bar-label">Conservative</div>
+              <div class="bar-track"><div class="bar-fill" style="width:18%;background:#6b7280"></div></div>
+              <div class="bar-val">160 copies ≈ €2,071/yr*</div>
+            </div>
+<div class="bar-row">
+              <div class="bar-label">Base case</div>
+              <div class="bar-track"><div class="bar-fill" style="width:49%;background:#2563eb"></div></div>
+              <div class="bar-val">420 copies ≈ €5,438/yr*</div>
+            </div>
+<div class="bar-row">
+              <div class="bar-label">Upside</div>
+              <div class="bar-track"><div class="bar-fill" style="width:100%;background:#059669"></div></div>
+              <div class="bar-val">850 copies ≈ €11,005/yr*</div>
+            </div><p class='fine'>*Illustrative only: copies × €36.99 list × ~35% author share. Assumptions: Illustrative estimates. The 2010 Micrium book’s rank (#7.8 million, 1 rating) is a dead listing, not a sales ceiling and not proof of a large category. Demand is the repeated H7 failure and one open lwIP req, which supports a few hundred serious buyers in year 1, not thousands. Price sits near one Nucleo ($40.81). Conservative is low because CubeMX screen captures date quickly and the audience is firmware-only, not makers. Upside assumes the book becomes the page engineers paste into the recurring Reddit thread. No bestseller in “STM32 Ethernet” was found, so none is invented..</p></div>
+
+      <div class="grid2">
+        <div>
+          <h3>Why invest now</h3>
+          <ul><li>The competing STM32 networking book is sixteen years old, on the wrong stack, with one rating and a Books rank in the multi-millions.</li><li>The pain is measured in weeks (a public post: three weeks, one of them spent only on the cache) and it is still being written in 2025.</li><li>The lab board’s current substitute is a stocked $40.81 Nucleo. The reader does not need a €2,000 protocol tool to finish chapter 1.</li></ul>
+        </div>
+        <div>
+          <h3>Risks (honest)</h3>
+          <ul><li>ST can ship a cleaner CubeMX flow and shrink the “it never pings” audience. The cache/DMA lesson would still be true. The “click these five checkboxes” chapter would not.</li><li>lwIP versus FreeRTOS+TCP versus NetX is a religious argument on the same threads. The book should get lwIP to ping and say when to leave it, not pretend one stack won.</li><li>Narrower than USB-C. Industrial firmware engineers buy; students on F103 boards without a PHY do not.</li><li>Author fit is the STM32 book, but that book never teaches Ethernet. This is new material, and the H7 memory map is easy to get wrong in print. Errata would hurt trust fast.</li></ul>
+        </div>
+      </div>
+
+      <h3>Draft outline</h3>
+      <ol><li>Ch 1 — What the link LED proves, and what a missing ARP reply means</li><li>Ch 2 — RMII versus MII, the 50 MHz clock, and the PHY address CubeMX guessed</li><li>Ch 3 — MDIO lab: read the PHY ID before you touch an IP address</li><li>Ch 4 — Where H7 DMA can see: D2 SRAM, the linker script, the 32-byte cache line</li><li>Ch 5 — MPU: non-cacheable descriptors, and the hard fault from a 256 KB region typed as 256 B</li><li>Ch 6 — lwIP with a static IP, Wireshark, and the first ping</li><li>Ch 7 — UDP then TCP, and the buffer that must come from the stack’s heap</li><li>Ch 8 — A fault tree: pin speed, wrong PHY, firewall, cache, and when to stop using this stack</li></ol>
+      <p class="newvs">The STM32 book’s communications chapter stops at UART, SPI, I2C, a short CAN introduction, and USB CDC. There is no RMII, PHY, or lwIP chapter. This is not the CAN FD book already proposed, and it is not a TCP/IP textbook. It is the bring-up that those books assume someone else already did.</p>
+    </section>
+    
+    <section class="idea" id="idea-5">
+      <div class="idea-head">
+        <div class="badge">Idea #5</div>
+        <h2>LVGL on STM32: A UI That Fits in the RAM You Have</h2>
+        <p class="sub">Partial buffers, DMA flush, and the tear you can see</p>
+      </div>
+
+      <div class="grid2">
+        <div>
+          <h3>Who buys this</h3>
+          <p>A firmware engineer who has an SPI or RGB TFT on an STM32 and has either drawn pixels by hand or bounced off LVGL’s flush callback. They do not have a 2 MB frame buffer. They need a menu, a value, and a touch that does not repaint the whole glass.</p>
+          <h3>Problem they feel</h3>
+          <p>A full RGB565 frame at 320×240 is already about 150 KB. SPI panels tear when the MCU writes display RAM while the panel reads it. LVGL’s docs show the API. They do not show the memory budget, the DMA-complete hook, or why one button repaints most of the screen.</p>
+          <h3>The pitch</h3>
+          <p class="pitch">People are already paying for this lesson in video form. FastBit’s “Mastering Microcontroller: STM32-LTDC, LCD-TFT, LVGL” is 4.8 from 494 ratings, 8 hours 3 minutes, 76 lectures, last updated November 2026, and it targets F429, F746, and an F407 plus an SPI panel. That is course demand, measured. An English STM32 book with a visible Amazon rating was not found in this scan. The printed alternatives are an ESP32 Arduino title in German (Edenhauser, 17 June 2025, 4.6 from 7 ratings) and a 352-page Spanish ESP32 book (Marcombo, 3 October 2026, listed at $52.57, no rating on the page seen). On Reddit in October 2025 a 51-point thread says LVGL “feels a bit heavy for tiny devices,” and a May 2025 post opens with “terrible screen-tearing.” A book that budgets the partial buffer, waits for DMA, and shows a before/after tear photo is the reference the course is not. It is also the part the hardware book never writes: that book stops at the display connector, the backlight, and the buttons.</p>
+        </div>
+        <div class="card">
+          <h3>Investment scores</h3>
+          
+    <div class="bar-row">
+      <div class="bar-label">Demand</div>
+      <div class="bar-track"><div class="bar-fill" style="width:80%;background:#2563eb"></div></div>
+      <div class="bar-val">8/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Market gap</div>
+      <div class="bar-track"><div class="bar-fill" style="width:70%;background:#7c3aed"></div></div>
+      <div class="bar-val">7/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Author fit</div>
+      <div class="bar-track"><div class="bar-fill" style="width:70%;background:#0891b2"></div></div>
+      <div class="bar-val">7/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Sales potential</div>
+      <div class="bar-track"><div class="bar-fill" style="width:70%;background:#059669"></div></div>
+      <div class="bar-val">7/10</div>
+    </div>
+          <p class="lab">Lab hardware ≈ €40</p>
+        </div>
+      </div>
+
+      <h3>Why this can sell — facts</h3>
+      <ul class="signals"><li><strong>Course people finish:</strong> FastBit STM32 + LVGL course: 4.8 from 494 ratings, 9 sections, 76 lectures, 8 h 3 min, updated 11/2026. Boards named on the page: STM32F429 Discovery, STM32F746 Discovery, STM32F407 plus an external SPI LCD. Price was not shown on the fetched page, so it is not stated. <span class='src'>(https://www.udemy.com/course/mastering-microcontroller-stm32-ltdc-lcd-tft-lvgl/)</span></li><li><strong>Forum demand:</strong> 8 October 2025, r/embedded, 51 points and 28 comments: small UIs on ESP32 and STM32, RAM, and slow SPI. The author says LVGL feels heavy on tiny devices. A 25-point reply describes a from-scratch partial redraw because a full buffer does not fit. <span class='src'>(https://www.reddit.com/r/embedded/comments/1o1gpky/whats_your_favorite_way_to_design_tiny_uis_for/)</span></li><li><strong>The failure mode:</strong> 20 May 2025: LVGL 9.3, partial buffers at 1/10 of a 480×272 panel, “terrible screen-tearing.” A reply walks the TE pin and notes that many modules do not bring that pin out. <span class='src'>(https://www.reddit.com/r/embedded/comments/1kqztcn/fix_screentearing_and_improve_performance_on_spi/)</span></li></ul>
+
+      <h3>Competing books (and why they leave money on the table)</h3>
+      <table>
+        <thead><tr><th>Title</th><th>Year</th><th>Rating / reviews</th><th>Rank / signal</th><th>Weakness</th></tr></thead>
+        <tbody><tr><td>LVGL und ESP32 Touchdisplays (Markus Edenhauser, German)</td><td>2025</td><td>4.6 / 7 reviews</td><td>Amazon.com.au Kindle listing, publication 17 June 2025. Rank not shown on the snippet opened. Sold as a companion to the author’s video course.</td><td>German, Arduino, ESP32, not STM32. Seven ratings do not prove a book market. A reviewer calls it a short introduction, which is the ceiling of a video tie-in.</td></tr><tr><td>Interfaces gráficas con LVGL y ESP32 (Tomás Domínguez Mínguez, Marcombo)</td><td>2026</td><td>not shown / not shown reviews</td><td>Amazon.com page: 1st edition, 3 October 2026, 352 pages, $52.57. No star rating was shown.</td><td>Spanish, ESP32, and the Cheap Yellow Display. Zero visible ratings a few months after publication. It does not teach STM32 LTDC, DMA flush, or a partial buffer on a part with no PSRAM.</td></tr></tbody>
+      </table>
+
+      <h3>What angry / disappointed buyers say</h3>
+      <ul class="quotes"><li>“I get terrible screen-tearing, is there any way to COMPLETLY get rid off that? (Reddit r/embedded, 20 May 2025, LVGL 9.3 on a SPI panel)”</li><li>“LVGL is powerful but feels a bit heavy for tiny devices. Sometimes a lightweight custom layer actually feels smoother. (Reddit r/embedded, 8 October 2025, 51-point thread)”</li><li>“My issue is that I used a button matrix and for some reason in LVGL redrawing a button in the matrix needs to redraw the entire matrix which ends up being 75% of the screen and most of the time is spent software redrawing. (Reddit, 5 February 2025)”</li></ul>
+
+      <h3>Year-1 sales case (illustrative)</h3>
+      <div class="card"><div class="bar-row">
+              <div class="bar-label">Conservative</div>
+              <div class="bar-track"><div class="bar-fill" style="width:21%;background:#6b7280"></div></div>
+              <div class="bar-val">170 copies ≈ €2,082/yr*</div>
+            </div>
+<div class="bar-row">
+              <div class="bar-label">Base case</div>
+              <div class="bar-track"><div class="bar-fill" style="width:50%;background:#2563eb"></div></div>
+              <div class="bar-val">400 copies ≈ €4,899/yr*</div>
+            </div>
+<div class="bar-row">
+              <div class="bar-label">Upside</div>
+              <div class="bar-track"><div class="bar-fill" style="width:100%;background:#059669"></div></div>
+              <div class="bar-val">800 copies ≈ €9,797/yr*</div>
+            </div><p class='fine'>*Illustrative only: copies × €34.99 list × ~35% author share. Assumptions: Illustrative estimates. The demand number that exists is 494 course ratings, not a book rank. German and Spanish LVGL books are too new and too small (7 ratings, or none shown) to treat as a sales comp. The base case assumes some of those course buyers, plus STM32 owners with a cheap SPI TFT, want a paper lab FastBit does not give them: memory math and tear photos. Conservative assumes the course is enough and LVGL 9 API churn scares reviewers. Lab hardware is about €40 as an estimate (a common SPI TFT plus a Nucleo-class board); a live Amazon.de TFT price was not captured in this scan. Upside needs an English search result that the Spanish and German books do not occupy..</p></div>
+
+      <div class="grid2">
+        <div>
+          <h3>Why invest now</h3>
+          <ul><li>494 ratings at 4.8, updated November 2026, means people pay to be taught STM32 graphics now.</li><li>The printed LVGL books found are ESP32, in German or Spanish, and almost unreviewed. The English STM32 slot is empty.</li><li>The pain is specific and photographable: tearing, a button that repaints 75% of the glass, a frame buffer that does not fit.</li></ul>
+        </div>
+        <div>
+          <h3>Risks (honest)</h3>
+          <ul><li>FastBit already owns the “watch me wire the F429” relationship. A book that repeats the course outline will lose. The book has to be the thing you keep on the bench after the videos.</li><li>LVGL 8 versus 9 breaks examples. Pin the version in the title or the book looks wrong in a year.</li><li>Display modules lie about the controller and the TE pin. The lab has to name one panel that was actually built, and say what changes on the next one.</li><li>Author fit is good on STM32 and on the electrical display chapter already written, and weaker on widget design. Stay with flush, memory, and one product screen. Do not write a graphic-design book.</li><li>€40 lab cost is an estimate. Discovery boards used by the Udemy course cost more than a Nucleo plus a SPI panel.</li></ul>
+        </div>
+      </div>
+
+      <h3>Draft outline</h3>
+      <ol><li>Ch 1 — Pixels, RGB565, and why 320×240 does not fit twice</li><li>Ch 2 — SPI panel bring-up: ID register, MADCTL, and a solid color before any library</li><li>Ch 3 — LVGL tick, the flush callback, and calling flush-ready from DMA complete</li><li>Ch 4 — Partial buffers: how many lines, and the tear when you guess</li><li>Ch 5 — One screen: label, bar, button. Measure stack and heap, do not admire the demo</li><li>Ch 6 — Touch or an encoder, and the event that must not block the flush</li><li>Ch 7 — When a widget repaints the world, and how to clip it</li><li>Ch 8 — What changes if you actually have LTDC and a full frame, in one chapter, not a second book</li></ol>
+      <p class="newvs">The hardware book’s display chapter chooses OLED versus TFT, routes SPI, and sizes a backlight. It does not run LVGL, size a partial buffer, or synchronize DMA to a panel. The STM32 book has no display chapter. This is not a second copy of that electrical design, and it is not the TinyML book.</p>
+    </section>
+    
+    <section class="idea" id="idea-6">
+      <div class="idea-head">
+        <div class="badge">Idea #6</div>
+        <h2>Ship the Cell: Charger, Protection, and a Fuel Gauge</h2>
+        <p class="sub">A one-cell product lab that stops before the electrochemistry</p>
+      </div>
+
+      <div class="grid2">
+        <div>
+          <h3>Who buys this</h3>
+          <p>A hardware engineer putting a single Li-ion or LiPo into a product who can copy a TP4056 module and still cannot say when charging ended, what the protection FET opened for, or why the gauge reads 100% on a tired cell. They are not trying to publish a cell model.</p>
+          <h3>Problem they feel</h3>
+          <p>The specialist book is a physics text at specialist prices. The popular handbook is written for non-engineers and reads as dry even to them. The thing Amazon sells by the thousand is a €5 charger module, sometimes bundled with a pamphlet, which does not teach a schematic you would sign.</p>
+          <h3>The pitch</h3>
+          <p class="pitch">Gregory Plett’s Battery Management Systems, Volume I (Artech, 30 September 2015) is 4.9 from 20 ratings, Books rank #1,767,676, #233 in Electric Energy, and the copy opened was a used listing at GBP 86. The description is microscale equations and reduced-order cell models. Zero percent of those ratings are 3 stars or below: the audience that wants the math is happy, and it is a small audience. Isidor Buchmann’s Batteries in a Portable World, 4th edition (29 April 2017) is the book normal buyers find: 4.6 from 143 ratings, GBP 23.19 from the publisher, subtitled for non-engineers. On Goodreads (45 ratings) Ken Thomas calls it “the driest technical book I have ever read,” and another reader says the “crash course” marketing is deceiving. In September 2025 on r/embedded the question is still “which BMS chips” and “safe schematic layouts,” and the first reply is that they know of no course. Meanwhile AZDelivery’s TP4056 module is €4.99 with 1,506 ratings. The gap is not “are batteries interesting.” The gap is a bench that uses a protected charger and a real gauge (Eckstein lists the Adafruit MAX17048 at €7.95) and refuses to be either Plett or a module insert.</p>
+        </div>
+        <div class="card">
+          <h3>Investment scores</h3>
+          
+    <div class="bar-row">
+      <div class="bar-label">Demand</div>
+      <div class="bar-track"><div class="bar-fill" style="width:70%;background:#2563eb"></div></div>
+      <div class="bar-val">7/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Market gap</div>
+      <div class="bar-track"><div class="bar-fill" style="width:80%;background:#7c3aed"></div></div>
+      <div class="bar-val">8/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Author fit</div>
+      <div class="bar-track"><div class="bar-fill" style="width:70%;background:#0891b2"></div></div>
+      <div class="bar-val">7/10</div>
+    </div>
+          
+    <div class="bar-row">
+      <div class="bar-label">Sales potential</div>
+      <div class="bar-track"><div class="bar-fill" style="width:70%;background:#059669"></div></div>
+      <div class="bar-val">7/10</div>
+    </div>
+          <p class="lab">Lab hardware ≈ €35</p>
+        </div>
+      </div>
+
+      <h3>Why this can sell — facts</h3>
+      <ul class="signals"><li><strong>No course, said in public:</strong> 27 September 2025, r/embedded: “I want to understand which BMS chips to use and how to design safe schematic layouts around them.” First reply, as returned in search of that thread: “I don’t know of any specific courses,” and points at Buchmann plus The Art of Electronics. A later reply recommends Barsukov and Qian, Battery Power Management for Portable Devices (2013). <span class='src'>(https://www.reddit.com/r/embedded/comments/1ns2y33/good_course_for_battery_implementation/)</span></li><li><strong>Modules, not books, are the volume:</strong> AZDelivery TP4056 on Amazon.de: €4.99, 4.6 from 1,506 ratings, and the listing advertises an included e-book. Paradisetronic TP4056+DW01: €6.68, 3.8 from 38 ratings. That is the hobby ceiling. A €33 engineering book only works if it is obviously not that pamphlet. <span class='src'>(https://www.amazon.de/dp/B089QJZ3QP and https://www.amazon.de/dp/B07GDRNDMS)</span></li><li><strong>A gauge you can buy:</strong> Eckstein shop: Adafruit MAX17048 fuel-gauge breakout, €7.95 incl. VAT, in stock on the page opened. BerryBase lists a BQ27441 module at €5.70 and marked unavailable. Lab total of €35 is an estimate that adds a protected cell; the cell’s street price was not captured. <span class='src'>(https://eckstein-shop.de/Adafruit-MAX17048-LiPoly-LiIon-Fuel-Gauge-and-Battery-Monitor-STEMMA-JST-PH-QT-Qwiic-EN)</span></li><li><strong>Adjacent hiring, not a BMS-only req:</strong> The same Nextpower posting that asks for lwIP also builds firmware for battery energy storage converters and lists BMS/EMS interfaces as a nice-to-have. Use it as context, not as “there is a BMS book job.” <span class='src'>(https://nextracker.wd5.myworkdayjobs.com/nextpower_careers/job/Firmware-Engineer---Power-Conversion_NX-5084)</span></li></ul>
+
+      <h3>Competing books (and why they leave money on the table)</h3>
+      <table>
+        <thead><tr><th>Title</th><th>Year</th><th>Rating / reviews</th><th>Rank / signal</th><th>Weakness</th></tr></thead>
+        <tbody><tr><td>Battery Management Systems, Volume I (Gregory L. Plett)</td><td>2015</td><td>4.9 / 20 reviews</td><td>Books rank #1,767,676; #233 in Electric Energy; #320 in Physics of Electricity; #3,260 in Engineering (Amazon.com page opened 2026-12-06). Used copy shown at GBP 86.</td><td>Equivalent-circuit and physics-based cell models, not a charger schematic, a protection FET, or an I2C gauge. Strong ratings, small rank, specialist price. A product designer will not extract a layout from it.</td></tr><tr><td>Batteries in a Portable World, 4th ed (Isidor Buchmann)</td><td>2017</td><td>4.6 / 143 reviews</td><td>GBP 23.19, sold by Cadex on the Amazon.com page opened 2026-12-06. Best Sellers Rank was not shown on that page, so none is stated. Goodreads: 45 ratings, 24% at 3 stars.</td><td>Subtitle is “for Non-Engineers.” Readers who finish it still do not have a charge-termination lab or a fuel-gauge register map. Goodreads: dry, repetitive, and “not a crash course.”</td></tr></tbody>
+      </table>
+
+      <h3>What angry / disappointed buyers say</h3>
+      <ul class="quotes"><li>“This has to be the driest technical book I have ever read!!!! The book contains good information and I know it is a technical manual, but my goodness!!!! (Ken Thomas, Goodreads, on Batteries in a Portable World, 26 October 2016)”</li><li>“This books marketing is a bit deceiving. I would not call it a &quot;crash course&quot; ... There doesn&#x27;t seem to be too many options here. (Zach, Goodreads, 16 January 2016)”</li><li>“An encyclopedia of information about battery and related technologies. Being a technical book, it&#x27;s a bit difficult to read. ... may not be organised in the best logical flow. (Samuel Premkumar, Goodreads, 1 September 2017)”</li><li>“I want to understand which BMS chips to use and how to design safe schematic layouts around them. Where’s the best place to start learning about this? (Reddit r/embedded, 27 September 2025)”</li></ul>
+
+      <h3>Year-1 sales case (illustrative)</h3>
+      <div class="card"><div class="bar-row">
+              <div class="bar-label">Conservative</div>
+              <div class="bar-track"><div class="bar-fill" style="width:20%;background:#6b7280"></div></div>
+              <div class="bar-val">140 copies ≈ €1,617/yr*</div>
+            </div>
+<div class="bar-row">
+              <div class="bar-label">Base case</div>
+              <div class="bar-track"><div class="bar-fill" style="width:50%;background:#2563eb"></div></div>
+              <div class="bar-val">350 copies ≈ €4,041/yr*</div>
+            </div>
+<div class="bar-row">
+              <div class="bar-label">Upside</div>
+              <div class="bar-track"><div class="bar-fill" style="width:100%;background:#059669"></div></div>
+              <div class="bar-val">700 copies ≈ €8,083/yr*</div>
+            </div><p class='fine'>*Illustrative only: copies × €32.99 list × ~35% author share. Assumptions: Illustrative estimates, and the most conservative of the four on purpose. Buchmann’s 143 ratings since 2017 show a real battery readership at about GBP 23, aimed at non-engineers. Plett’s 20 ratings and #1.8 million Books rank show the specialist math audience is small even at GBP 86. The €4.99 TP4056 with 1,506 ratings shows hardware volume that will not convert at €33. Base case is a slice of product designers who are embarrassed to ship a bare module and who will not buy Plett. Upside needs the book to be the thing the September 2025 Reddit thread did not have. Copy counts are estimates. Do not read 1,506 module ratings as 1,506 book buyers..</p></div>
+
+      <div class="grid2">
+        <div>
+          <h3>Why invest now</h3>
+          <ul><li>The two books that actually have ratings miss the buyer: one is cell physics (20 ratings, specialist price), one is for non-engineers (143 ratings) and still called dry.</li><li>A 2025 forum ask for a safe BMS schematic got “I don’t know of any specific courses.”</li><li>The lab is cheap if it stays on protected 1S modules: charger-with-protection €6.68, gauge board €7.95. That is a book you can write without a battery lab.</li></ul>
+        </div>
+        <div>
+          <h3>Risks (honest)</h3>
+          <ul><li>Safety. The book must not teach bypassing a protection IC, paralleling unprotected cells, or a charger current “mod” as a project. One careless figure becomes the review.</li><li>The €5 module-plus-ebook bundle is the real competitor for casual buyers. Positioning has to be hostile to that pamphlet or the book gets compared to it and loses on price.</li><li>Author fit is hardware debugging, not electrochemistry. Stay on CC/CV termination, the protection thresholds, and the gauge registers. Do not drift into Plett’s territory.</li><li>Multi-cell packs, balancing, and ISO 26262 BMS jobs are a different, more expensive book. Promising them will disappoint the reader this lab can actually serve.</li><li>Fuel-gauge ICs go obsolete (the BQ27441 module was already unavailable at BerryBase). Teach the measurement, name one live part.</li></ul>
+        </div>
+      </div>
+
+      <h3>Draft outline</h3>
+      <ol><li>Ch 1 — What you are allowed to copy from a TP4056 module, and what you are not</li><li>Ch 2 — CC then CV, termination current, and a scope shot of the moment charge actually ends</li><li>Ch 3 — DW01-class protection: overcharge, over-discharge, and the FET that opened</li><li>Ch 4 — A protected 1S schematic you could defend in a design review</li><li>Ch 5 — Fuel gauge on I2C: voltage, percent, and why a new cell lies</li><li>Ch 6 — Empty, full, and a load step. Compare the gauge to a meter</li><li>Ch 7 — NTC, charge inhibit, and the temperature corner the module ignored</li><li>Ch 8 — What this lab does not cover: packs, balancers, and cell models</li></ol>
+      <p class="newvs">The hardware book’s power chapter budgets a 5 V USB-C sink, an LDO, and rail checks for a hub that is not battery powered. The BLDC book is motors. Nothing already published teaches charge termination, a protection FET, or a fuel-gauge register. This is not a second motor-power book and not a chemistry text.</p>
+    </section>
+    
+
+  <section class="cta">
+    <p><strong>Decision needed.</strong> Reply to the email with for each idea number:
+    <strong>OK</strong> / <strong>NO</strong> / your comments (e.g. “#3 OK, #4 NO, #5 change audience to automotive”).
+    Keep the subject line so the agent can find your answer next week.</p>
+  </section>
+</div>
+</body>
+</html>

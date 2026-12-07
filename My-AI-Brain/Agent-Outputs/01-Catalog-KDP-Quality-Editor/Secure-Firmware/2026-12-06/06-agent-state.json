@@ -1,0 +1,21 @@
+{
+  "book_id": "securefw",
+  "status": "complete",
+  "chapters_done": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+  "last_chapter": 18,
+  "last_success": "2026-12-06",
+  "model": "cursor-grok-4.6-high",
+  "run_started": "2026-12-06",
+  "last_error": null,
+  "runs": [
+    {
+      "date": "2026-12-06",
+      "model": "cursor-grok-4.6-high",
+      "result": "full_pass",
+      "pages": 554,
+      "ebook": "_book_agent/output/securefw/2026-12-06/SecureFirmware_ebook.pdf",
+      "print": "_book_agent/output/securefw/2026-12-06/SecureFirmware_KDP_7x10_PrintPDF.pdf",
+      "report": "_book_agent/reports/2026-12-06-securefw-full.md"
+    }
+  ]
+}

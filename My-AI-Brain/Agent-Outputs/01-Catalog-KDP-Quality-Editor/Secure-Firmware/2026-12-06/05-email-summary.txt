@@ -1,0 +1,23 @@
+Secure Firmware full quality pass is done (2026-12-06).
+
+What I did
+- Read all 18 numbered chapters as a junior engineer who paid for the book.
+- Fixed the worst factual and copy-paste traps (CRA dates, Mars Climate Orbiter, fake imgtool commands, H743 RAM map, nRF5340 network-core clock, RDP Level 1, capstone flash map that did not fit 2 MB, PQC already-finalized, CVE-2024-XXXX, etc.).
+- Scaled overflowing TikZ to the 7×10 text block. Did not delete the AI-looking PNG openers; captions now say they are illustrations.
+- Built both PDFs. I did not touch the PDFs in the SecureFirmware folder you use for upload.
+
+PDFs (review these, then you upload if you want)
+- Ebook: _book_agent/output/securefw/2026-12-06/SecureFirmware_ebook.pdf
+  554 pages, 7.0 × 10.0 in
+- KDP print (PDF 1.4, fonts embedded): _book_agent/output/securefw/2026-12-06/SecureFirmware_KDP_7x10_PrintPDF.pdf
+  same page count and trim
+
+HTML change report is attached (text diffs + a sample of figure pages).
+
+What you still need to do
+1. Print-check Figs 9.4, 11.2, 14.3, 17.1 at 100%.
+2. Confirm github.com/naderilahi/secure-firmware-book exists or drop that clone line.
+3. Decide the Amazon “hardware you need” list: H743 Nucleo + L5/U5 + nRF5340, not “one Discovery Kit for everything.”
+4. I did not KDP-upload and I did not push git.
+
+Full write-up: _book_agent/reports/2026-12-06-securefw-full.md

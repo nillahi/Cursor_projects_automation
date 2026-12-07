@@ -4,3 +4,8 @@
 *.log
 .env
 .env.*
+
+# Agent deliverables stay on disk for Nader; keep heavy binaries out of git
+My-AI-Brain/Agent-Outputs/**/*.pdf
+My-AI-Brain/Agent-Outputs/**/*.png
+My-AI-Brain/Agent-Outputs/**/figures/

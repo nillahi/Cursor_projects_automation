@@ -1,0 +1,29 @@
+STM32G4 Motor Control Lab: From CubeMX to Sensorless FOC on Real Hardware
+
+Who it is for: Junior embedded engineers and students who bought a Nucleo motor kit (or P-NUCLEO-IHM03) and get stuck between Motor Control Workbench, X-CUBE-MCSDK, and “why did it stall after five seconds?”. It solves the jump from FOC theory to a working, debuggable lab on real STM32G4 hardware.
+
+Why this is a good idea — how I researched it:
+- Demand: Hiring for STM32 BLDC/FOC firmware is active (Capstan Medical, 1X, Allen Control Systems, Salient Motion). English Amazon is mostly theory texts: Sang-Hoon Kim (2017, ~$120, MATLAB-heavy) and Chang-liang Xia (2012, Wiley, ~$200, 1 review at 2★). China already sells an STM32G4 + X-CUBE-MCSDK practice book (Xu et al., Dec 2023) — proof of demand; English has no equivalent. ST’s free MOOC/workshop helps but is not a durable, scoped book. Kit price ~$97 (ST store) / ~$100–130 (DigiKey/Newark).
+- What readers complain about: Your BLDC Part I Amazon reviews flag unreadable/AI-looking diagrams and need for editing (DE: “Viele der Diagramme und Schaltpläne sind unleserlich”; US: “Heavy AI use… diagrams… not industry standard”). Reddit on ST Motor Workbench: “wasted an entire day… sample code… ton of errors”; others say MCSDK code is “complex and heavily generated” and prefer SimpleFOC. Gap is not more FOC math — it is a clear English walkthrough with scope traces and fault trees.
+- The gap your book fills: English, kit-based lab for MCSDK v6 + P-NUCLEO-IHM03: Workbench → CubeMX → flash → tune → sensorless FOC, with failure modes (stall, startup, current sense). Not another survey of Clarke/Park.
+- Scores: demand 8/10, gap 9/10, fit 9/10
+
+Draft outline:
+1. Kit unpack and safe bench setup
+2. Motor Profiler: parameters that actually matter
+3. Workbench project: FOC vs six-step choices
+4. CubeMX/CubeIDE: what you must not touch
+5. First spin: start/stop API and Motor Pilot
+6. Current sensing: single vs three shunt on the scope
+7. Sensored six-step lab (Hall)
+8. Sensored FOC and PI tuning under load
+9. Sensorless observers and startup sequences
+10. Faults: overcurrent, stall, recovery without brick
+11. From generated code to your own control hooks
+12. Capstone: speed profile + logging checklist
+
+What you can reuse: FOC/SVPWM/sensorless chapters and figures from BLDC Part I; STM32 timer/ADC/DMA teaching from the STM32 book; power-stage intuition from HW Design. New work is MCSDK labs, screenshots, and scope photos.
+
+Risks: Part I’s figure reputation must not repeat here; MCSDK version churn (v5→v6); ~$100 kit limits impulse buyers; some overlap with Part I FOC chapters — keep this strictly lab/companion.
+
+Please reply with: OK / NO / your comments

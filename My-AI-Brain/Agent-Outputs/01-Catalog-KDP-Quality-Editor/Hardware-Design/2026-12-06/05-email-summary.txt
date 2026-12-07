@@ -1,0 +1,26 @@
+Hardware Design full quality pass, 2026-12-06.
+
+Think Like an Expert Hardware Designer (book_v2.tex).
+
+What changed
+- Power chapter now uses the budget table's 530 mA peak. The old validation treated the AP2112 like a buck (efficiency in the input-current formula) and reused a 62 C/W thermal number with an 850 mA load the part cannot supply.
+- AP2112K is SOT25. Datasheet thetaJA is 184 C/W. At 530 mA and 5.25 V the junction is far past thermal shutdown. Typical 230 mA is the usable region. The radio needs a buck before this is a product.
+- SGP30 corrected to 1.62-1.98 V, 48.8 mA measurement current, 6-pin DFN. 3.3 V on VDD destroys it. The 1.8 V LDO is fed from VBUS, matching the power schematic.
+- I2C rise time now uses the 30-70 percent factor (0.847 RC). Pull-ups in the BOM are 2.2 k ohm, matching the chapter.
+- Polyfuse ordering code: 1812L050 is 0.50 A hold, not 5 A. BOM is now 1812L150 (1.5 A hold).
+- G5V-2 standard coil is 50 ohm / 100 mA. Contacts are 2 A at 30 VDC and 0.5 A at 125 VAC. Not a mains lamp relay. 2N7002 Rds(on) is specified at 4.5 V, not at Vgs(th).
+- Display block diagram no longer draws the LED arrow through the button box.
+
+PDFs (not uploaded, not in the book folder)
+- Ebook: _book_agent/output/hwdesign/2026-12-06/book_v2.pdf
+- KDP print PDF/X: _book_agent/output/hwdesign/2026-12-06/book_v2_kdp_print_pdfx.pdf
+- Change report attached.
+
+Still yours
+- The schematic still shows the SOT25 LDO feeding WiFi. The text now says that fails thermally. Pick a buck, or split the rail, and update the Altium project.
+- The board render shows an SRD-05VDC relay. The BOM and coil math use Omron G5V-2. Choose one part.
+- USB peak is about 1.13 A. The design needs a USB-C source that advertises at least 1.5 A on CC.
+- Cover spine was built for about 405 pages. This PDF is 410 pages. Recalculate the KDP cover before you upload.
+- MCU chapter still has TODO notes for datasheet screenshots. I did not invent those figures.
+
+No KDP upload. No git push.

@@ -1,0 +1,18 @@
+Nader,
+
+No reply yet on ideas #1 and #2. This batch is four new niches, not sequels.
+
+Ranked by sales potential (illustrative, not a forecast): #3 USB-C Power Delivery and #4 STM32 Ethernet (both 8/10), then #5 LVGL on STM32 (7), then #6 one-cell charger and fuel gauge (7).
+
+Invest because:
+#3 — Laptop USB-C / USB PD rules have applied since 28 April 2026. Amazon.de already sells trigger boards (€8.99 for a 4-pack, 17 ratings). USB Complete (2015) is still #12 in Device Drivers, but it teaches Visual C#, not a CC-line failure.
+#4 — The only STM32 TCP book still listed is from 2010 (1 rating, Books rank about #7.8 million) and uses a dead stack. A June 2025 post describes three weeks lost on H7 Ethernet, one of them only on the cache.
+#5 — A current STM32 + LVGL course is 4.8 from 494 ratings (updated November 2026). I did not find an English STM32 LVGL book with a visible rating.
+#6 — Battery Management Systems Vol. I is cell physics (4.9 from 20 ratings). The popular handbook is explicitly for non-engineers (4.6 from 143). In September 2025 a forum still asked where to learn a safe charger schematic.
+
+Tables, quotes, ranks, and year-1 copy cases are in the attached HTML. Open it in a browser.
+
+Reply on this thread, one line per idea: OK, NO, or a comment.
+Example: #3 OK, #4 NO, #5 too close to the display chapter, #6 OK if we stay on protected 1S modules.
+
+— Ideas agent

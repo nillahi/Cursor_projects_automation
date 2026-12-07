@@ -1,0 +1,14 @@
+BLDC Motor Control (Part I) — full quality pass complete (2026-12-06).
+
+All 12 chapters reviewed. Main fixes this run:
+- Chapter 12 troubleshooting flowcharts: layout was broken in print; repositioned with TikZ positioning library and scaled Fig 12.1 to keep caption on page.
+- Voice: tightened openings in ch 6–8, 10–12 (less AI “paradigm shift” phrasing).
+- Figures: 6.1 shunt labels, 7.1 stator sketch, 11.1 FOC diagram overlap; duplicate fig:back_calculation label split.
+
+PDFs (460 pp):
+- _book_agent/output/bldc/2026-12-06/all_book_ebook.pdf
+- _book_agent/output/bldc/2026-12-06/BLDC_KDP_7x10_PrintPDF.pdf
+
+HTML change report attached. Full notes: _book_agent/reports/2026-12-06-bldc-full.md
+
+Please spot-print Ch12 flowcharts before KDP upload.

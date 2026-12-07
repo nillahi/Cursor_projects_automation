@@ -1,0 +1,34 @@
+CAN on the Bench: Classical CAN, CAN FD, and the Faults a Debugger Hides
+Scope labs for juniors who can use SPI but cannot explain a missing ACK.
+
+Who it is for and what problem it solves
+Junior firmware engineers and self-taught makers who hit bus-off after buying a USB-CAN dongle. It teaches a frame they can defend on a scope: termination, bit timing, error counters, and the CAN FD speed change.
+
+Market analyst brief:
+- Scan: Amazon.com and Amazon.de across embedded, USB, RTOS, Zephyr, Rust, ESP32, Modbus, EMC, and analyzers; Reddit r/embedded; firmware ads. A 2005 CAN book still sells, and in June 2026 readers asked why books teach SPI, I2C, and UART but not CAN. Amazon.de bestsellers include USB-CAN and CAN FD adapters at about €30–€95.
+- Demand: Voss, A Comprehensible Guide to Controller Area Network (2005) is 4.3/93, about #98 in Microelectronics, Books rank about 844,315 (amazon.com/dp/0976511606). Reddit, 7 June 2026, 50 upvotes: no embedded book explained CAN (reddit.com/r/embedded/comments/1tza1vl/). Ford, Harman, and Aptiv ads ask for CAN FD.
+- Reader complaints: Voss buyers wrote “too much theoretical information and maybe they should introduce you about the practical point of view” and “It repeats itself over and over and over again.”
+- Gap: No finished English lab puts a missing ACK, a bad 120 ohm, error frames, and the CAN FD speed switch on a scope. Molinaro 2024 is French and Arduino-based. A June 2026 KDP book uses the MCP2515, which cannot speak CAN FD, and has no reviews (amazon.com/dp/B0H6FX7XCF). Voss’s replacement is an unfinished Substack.
+- Scores: demand 8/10, gap 8/10, author-fit 8/10
+
+Draft outline:
+1. Two nodes and a common ground
+2. Dominant and recessive on the scope
+3. Transceiver, termination, stubs
+4. Identifiers and arbitration
+5. Bit timing and sample point
+6. Filters that drop a message
+7. Error counters and bus-off
+8. CAN FD and the BRS speed change
+9. The other node does not ACK
+10. A small driver proved on the wire
+11. A €30 USB-CAN adapter
+12. Capstone: one fault, found from the wire
+
+What is new vs anything Nader already published
+Not a follow-on to the motor, security, TinyML, or hardware-hub books. The STM32 book has one intro CAN section on the F401, where CAN shares pins with USB. This book is the bus and stands alone.
+
+Risks
+Voss still sells, and the top Reddit reply said you do not need a book. Leave UDS and CANoe out. Use real scope photos. Lab about €40–70: one programmable board, a CAN FD USB adapter (MKS CANable 2.0, €29.99 on Amazon.de), and a CAN FD transceiver. Many SN65HVD230 boards are classical CAN only.
+
+Please reply with: OK / NO / your comments
