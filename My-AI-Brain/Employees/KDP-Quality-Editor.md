@@ -19,6 +19,7 @@ Continuously review and improve Nader’s Amazon KDP books so students understan
 - **Models:** BLDC → `claude-opus-5-thinking-high`; STM32 → `gpt-5.6-sol-xhigh`; HW Design → `claude-sonnet-5-thinking-xhigh`; Secure Firmware → `gpt-5.3-codex-xhigh`; TinyML → `gpt-5.6-sol-high`; Ideas → `grok-4.7-xhigh`.
 - **Book agents:** full-book quality pass (all chapters): reader critique, human voice, figures/pages, ebook + KDP print PDF, HTML change report, email to Hotmail. Git commits serialized via `git_locked.sh`.
 - **Change report:** `output/<book>/<date>/changes.html` attached to email.
+- **Owner browser folder:** after each successful run, deliverables are copied to `My-AI-Brain/Agent-Outputs/01-Catalog-KDP-Quality-Editor/` (see that folder’s README). PDFs/figures stay on disk; use `publish_outputs.sh` to refresh.
 - **Market analyst** (`IDEAS_PROMPT.md`): expert free market scan; **batch of 4 ideas/week** with persuasive HTML pitch (`make_ideas_report.py`: scores, competitor table, demand facts, illustrative year-1 sales case). Email subject `New book ideas batch – …` with HTML attached. Reply per idea OK / NO / comments (`read_replies.py`).
 - **Review progress:** full parallel pass started 2026-12-06 (earlier: only BLDC ch 1–2).
 - Never publish book **PDFs** on GitHub. Book **LaTeX text** stays off public GitHub; a **private** LaTeX-only repo is allowed only if Nader approves it for Cursor cloud Automations. Companion **software code** stays in the existing public repos (`nillahi/TinMLBook`, `nillahi/STM32_Embedded_Book`).
