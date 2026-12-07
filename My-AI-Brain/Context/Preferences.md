@@ -4,6 +4,8 @@
 
 Preference: Clear, calm, concise, professional. For book feedback, use plain teaching language students understand. Confirmed: 2026-12-05. Applies to: briefings, drafts, book reviews.
 
+Preference: **Book manuscript voice must feel human, not AI.** Use Nader’s direct technical teaching style; add short anonymous professional/lab stories when helpful; never invent company names or person names; kill AI clichés; prefer concrete bench details and uneven natural rhythm. Full rules: `Books_Amazon/_book_agent/HUMAN_VOICE.md`. Confirmed: 2026-12-07. Applies to: all book-writing/editing agents and Catalog.
+
 ## How I like work delivered
 
 Preference: Concise actionable briefing with next actions and source references (~300–500 words excluding draft bodies). Confirmed: 2026-12-05. Applies to: assistant briefings.
